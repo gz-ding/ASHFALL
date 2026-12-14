@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.jpg binary
+*.hdr binary
+*.glb binary
+*.mp4 binary
+/index.html text eol=lf -diff linguist-generated=true
+/lib/three.min.js linguist-vendored=true
